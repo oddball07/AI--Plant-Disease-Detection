@@ -1,0 +1,18 @@
+Bacterial Spot
+Black Measles
+Black Rot
+Citrus Greening
+Early Blight
+Healthy
+Late Blight
+Leaf Blight(Leaf Spot)
+Leaf Mold
+Leaf Scorch
+Leaf Spot
+Mosaic Virus
+Powdery Mildew
+Rust
+Scab
+Target Spot
+Two Spotted Spider Mite
+Yellow Leaf Curl Virus

@@ -1,0 +1,5 @@
+train: /content/drive/MyDrive/dataset/YOLOv8/YoloV8 Training/Plant Disease Dataset/train/images
+val: /content/drive/MyDrive/dataset/YOLOv8/YoloV8 Training/Plant Disease Dataset/valid/images
+
+nc: 19
+names: ['Bacterial Spot', 'Black Measles', 'Black Rot', 'Citrus Greening', 'Early Blight', 'Healthy', 'Late Blight', 'Leaf Blight(Leaf Spot)', 'Leaf Mold', 'Leaf Scorch', 'Leaf Spot', 'Mosaic Virus', 'Powdery Mildew', 'Rust', 'Scab', 'Target Spot', 'Two Spotted Spider Mite', 'Yellow Leaf Curl Virus', 'White Bug']
